@@ -364,6 +364,14 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
 .hm-crown { width: 84px; height: 105px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.5)) drop-shadow(0 0 22px rgba(58,104,242,.45)); }
 .hm-hero h1 { text-transform: uppercase; letter-spacing: .1em; font-size: 2.1rem; }
 .ka-crown { width: 46px; height: 58px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.4)); }
+/* Kingdom AI banner: let the status chip wrap below, and never clip the gold tagline */
+.ka-head { flex-wrap: wrap; row-gap: 10px; }
+.ka-title { flex: 1 1 150px; }
+.ka-head .chip { order: 3; }
+.ka-tag { overflow-wrap: anywhere; padding-bottom: 2px; }
+/* Create tab: put the status chip above its sentence so the text uses the full width on phones */
+#v-create ul.ticks li { flex-direction: column; gap: 4px; align-items: flex-start; }
+#v-create ul.ticks li > span:first-child { margin-top: 0; }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -492,7 +500,7 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
     </button>
     <button class="appcard" type="button" data-go="smmh" id="hm-smmh">
       <span class="chip gold">Coming soon</span>
-      <b>SMMH</b>
+      <b>VELORA</b>
       <span class="d">Mobile-money safety guidance. Withdrawals are not available yet.</span>
     </button>
   </div>
@@ -553,7 +561,7 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
       <li><span class="chip gold">Testing</span><span>Mtaani listings and public posts are shared with everyone who opens this site.</span></li>
       <li><span class="chip gold" id="hm-stand-chip">Checking...</span><span id="hm-stand-txt">Kingdom AI text help.</span></li>
       <li><span class="chip danger">Not available</span><span>AI image and AI video generation. They need an outside service.</span></li>
-      <li><span class="chip gold">Soon</span><span>SMMH withdrawals. No money moves and no balances are shown.</span></li>
+      <li><span class="chip gold">Soon</span><span>VELORA withdrawals. No money moves and no balances are shown.</span></li>
       <li><span class="chip ok">Note</span><span>This site does not take payments or hold any money.</span></li>
     </ul>
   </div>
@@ -1009,13 +1017,13 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
   </div>
 </section>
 
-<!-- SMMH -->
+<!-- VELORA -->
 <section class="view" id="v-smmh" hidden>
   <div class="stack">
-    <span class="eyebrow">SMMH · Payments guidance</span>
-    <h2>SMMH</h2>
+    <span class="eyebrow">VELORA · Payments guidance</span>
+    <h2>VELORA</h2>
     <span class="chip gold" style="align-self:flex-start">Coming soon</span>
-    <p class="lede">SMMH is not live yet. It cannot move money, hold money or show balances. For now it offers safety guidance only.</p>
+    <p class="lede">VELORA is not live yet. It cannot move money, hold money or show balances. For now it offers safety guidance only.</p>
     <button class="btn ghost small ka-askbtn" type="button" data-ka-open="smmh">Ask Kingdom AI for help</button>
   </div>
 
@@ -1148,7 +1156,7 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
     <button class="btn ghost" type="button" id="pf-clear">Clear chat history</button>
     <p class="note" id="pf-clear-note" role="status"></p>
   </div>
-  <p class="note">Kingdom Core · Stage 1. SparkWorld, Mtaani Market and SMMH keep separate screens and data.</p>
+  <p class="note">Kingdom Core · Stage 1. SparkWorld, Mtaani Market and VELORA keep separate screens and data.</p>
   </div>
 </section>
 
@@ -1161,7 +1169,7 @@ a.btn { display: inline-block; text-decoration: none; text-align: center; }
     <button class="nav" type="button" data-go="sparkworld"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.3L21 12l-6.8 2.7L12 21l-2.2-6.3L3 12l6.8-2.7z"/></svg>Spark</button>
     <button class="nav" type="button" data-go="mtaani"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>Mtaani</button>
     <button class="nav" type="button" data-go="create"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/></svg>Create</button>
-    <button class="nav" type="button" data-go="smmh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>SMMH</button>
+    <button class="nav" type="button" data-go="smmh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>VELORA</button>
   </div>
 </nav>
 
@@ -1577,7 +1585,7 @@ window.KC_AI = {"enabled": false};
         "Return plain text: a product title on the first line, then a description of 2 to 3 short sentences, then one line starting with \"Good for:\".";
     },
     smmh: function (text) {
-      return "You are the SMMH safety guide. SMMH is not live yet: it cannot move money, hold money or show balances or transactions.\n" +
+      return "You are the VELORA safety guide. VELORA is not live yet: it cannot move money, hold money or show balances or transactions.\n" +
         "Explain mobile-money and digital-payment safety in simple English for people in Uganda. Never ask for a PIN, password or one-time code, and tell people never to share them. " +
         "Never claim to see the user's account, balance or any transaction. Do not give legal or financial advice. Keep the answer under 200 words and use plain text.\n\n" +
         "Question: " + text;
@@ -3511,7 +3519,7 @@ window.KC_AI = {"enabled": false};
   }
   cpRenderSrc(); crRenderAll();
 
-  /* ---------- SMMH ---------- */
+  /* ---------- VELORA ---------- */
   $("sm-withdraw").addEventListener("click", function () {
     $("sm-withdraw-note").textContent = "Withdrawals are coming soon. Nothing was sent, and no money moved.";
   });
@@ -3723,7 +3731,7 @@ window.KC_AI = {"enabled": false};
     }
   });
 
-  var KC_CONTACT = {"whatsapp": "", "email": ""};
+  var KC_CONTACT = {"whatsapp": "+256794996507", "email": ""};
 
   /* ---------- homepage: scroll buttons and the business request form ---------- */
   var HM_WA = String((KC_CONTACT && KC_CONTACT.whatsapp) || "").replace(/\D/g, "");
@@ -3834,7 +3842,7 @@ window.KC_AI = {"enabled": false};
     sparkworld: { label: "SparkWorld", mode: "content", sys: "The user opened you from the SparkWorld section (ideas for creators). Keep your help on video ideas, captions, hashtags, voice-over and posting plans." },
     mtaani: { label: "Mtaani Market", mode: "ads", sys: "The user opened you from the Mtaani Market section, a marketplace for small shops in Uganda. Help write truthful listings and adverts. Use only details the user gives; never invent features, prices, sellers or reviews." },
     create: { label: "Create", mode: "ads", sys: "The user opened you from the Create section (posters, videos and posts). Help with post text, captions and short video scripts." },
-    smmh: { label: "SMMH", mode: "general", sys: "The user opened you from the SMMH section. SMMH is not live: it cannot move money, hold money or show balances or transactions. Give simple mobile-money and digital-payment safety guidance only. Never claim to see the user's account. Do not give legal or financial advice." }
+    smmh: { label: "VELORA", mode: "general", sys: "The user opened you from the VELORA section. VELORA is not live: it cannot move money, hold money or show balances or transactions. Give simple mobile-money and digital-payment safety guidance only. Never claim to see the user's account. Do not give legal or financial advice." }
   };
   var kaMode = "business", kaCtx = null;
   function kaPrompt() {
