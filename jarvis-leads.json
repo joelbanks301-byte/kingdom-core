@@ -7,3 +7,68 @@
   "permission": "Ask before contacting anyone",
   "leads": []
 }
+
+{
+  "project": "KINGDOM CORE JARVIS",
+  "stage": 1,
+  "scan": "daily",
+  "market": "All businesses, restaurants and supermarkets first",
+  "permission": "Ask before contacting anyone",
+  "leads": [
+    {
+      "id": "KC-LEAD-001",
+      "name": "Warnda Food Garage",
+      "type": "Restaurant",
+      "location": "Kira Town, Mulawa",
+      "score": 82,
+      "priority": "High",
+      "score_status": "Provisional",
+      "services": ["Advertising", "Videos", "WhatsApp solutions"],
+      "contact_status": "Not contacted"
+    },
+    {
+      "id": "KC-LEAD-002",
+      "name": "Shopwise Supermarket Kira",
+      "type": "Supermarket",
+      "location": "Kira/Najjera",
+      "score": 80,
+      "priority": "High",
+      "score_status": "Provisional",
+      "services": ["Product adverts", "Posters", "WhatsApp catalogue"],
+      "contact_status": "Not contacted"
+    },
+    {
+      "id": "KC-LEAD-003",
+      "name": "Oak Cafe",
+      "type": "Restaurant",
+      "location": "Kira/Bulindo",
+      "score": 79,
+      "priority": "Medium",
+      "score_status": "Provisional",
+      "services": ["Food advertising", "Videos", "Website"],
+      "contact_status": "Not contacted"
+    },
+    {
+      "id": "KC-LEAD-004",
+      "name": "Etunganun Crave Spot",
+      "type": "Restaurant",
+      "location": "Mbogo Road 1, Kira",
+      "score": 78,
+      "priority": "Medium",
+      "score_status": "Provisional",
+      "services": ["Food adverts", "Videos", "WhatsApp orders"],
+      "contact_status": "Not contacted"
+    },
+    {
+      "id": "KC-LEAD-005",
+      "name": "Kenjoy Supermarket",
+      "type": "Supermarket",
+      "location": "Kira Road, Kampala",
+      "score": 76,
+      "priority": "Medium",
+      "score_status": "Provisional",
+      "services": ["Product campaigns", "Videos", "Digital catalogue"],
+      "contact_status": "Not contacted"
+    }
+  ]
+}
