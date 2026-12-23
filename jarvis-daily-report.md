@@ -1,53 +1,56 @@
 
-# KINGDOM CORE JARVIS
-## Daily Opportunity Intelligence Report
+---
 
-**Date:** [Date]
-**Report number:** [Number]
-**Scan status:** [Not started / Completed]
+## First Lead Search — Kira/Kampala
 
-### 1. Daily Summary
-- Opportunities discovered: 0
-- High-priority leads: 0
-- Medium-priority leads: 0
-- Low-priority leads: 0
+**Date:** 23 December 2026  
+**Status:** Preliminary research completed  
+**Leads identified:** 5  
+**Contacts made:** 0
 
-### 2. Top Customer Opportunities
+### Top 5 Opportunities
 
-For each opportunity:
-- Business name:
-- Business type:
-- Location:
-- Public contact:
-- Source link:
-- Potential business need:
-- Recommended KINGDOM CORE service:
-- Business need score: /40
-- Likelihood to pay score: /40
-- Business fit score: /20
-- Total score: /100
-- Priority: High / Medium / Low
-- Suggested next action:
+1. **Warnda Food Garage**
+   - Score: 82/100
+   - Priority: High
+   - Location: Kira Town, Mulawa
+   - Status: Not contacted
 
-### 3. Other Opportunities
-- Technology partnerships:
-- Tenders:
-- Website projects:
-- AI and automation projects:
+2. **Shopwise Supermarket Kira**
+   - Score: 80/100
+   - Priority: High
+   - Location: Kira/Najjera
+   - Status: Not contacted
 
-### 4. Recommended Actions
-1.
-2.
-3.
+3. **Oak Cafe**
+   - Score: 79/100
+   - Priority: Medium
+   - Location: Kira/Bulindo
+   - Status: Not contacted
 
-### 5. Owner Approval
-- Contacting prospects: Awaiting owner approval.
-- Spending money: Owner approval required.
-- Important changes: Owner approval required.
+4. **Etunganun Crave Spot**
+   - Score: 78/100
+   - Priority: Medium
+   - Location: Mbogo Road 1, Kira
+   - Status: Not contacted
 
-### 6. Scan Notes
-- Sources searched:
-- Sources unavailable:
-- Important limitations:
+5. **Kenjoy Supermarket**
+   - Score: 76/100
+   - Priority: Medium
+   - Location: Kira Road, Kampala
+   - Status: Not contacted
 
-**Report status:** Draft
+### First Businesses to Investigate
+
+1. Warnda Food Garage
+2. Shopwise Supermarket Kira
+
+### Important Notes
+
+- All five scores are provisional.
+- Advertising and online presence still need investigation.
+- Budgets and customer interest are not verified.
+- No businesses have been contacted.
+- Owner approval is required before contacting prospects.
+
+**Report status:** Research completed — verification pending.
