@@ -4,7 +4,7 @@ import java.util.Map;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
+@org.springframework.web.bind.annotation.CrossOrigin(origins = "https://joelbanks301-byte.github.io")
 @RestController
 @RequestMapping("/api/jarvis")
 public class StatusController {
