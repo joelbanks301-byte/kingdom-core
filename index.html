@@ -1,4 +1,3 @@
-<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -1209,8 +1208,8 @@ window.KC_AI = {"enabled": true};
     if (o.headers) for (var k in o.headers) h[k] = o.headers[k];
     var body = o.body;
     if (o.json !== undefined) { h["Content-Type"] = "application/json"; body = JSON.stringify(o.json); }
-    var res;
-    try { res = await fetch(BASE + path, { method: o.method || "GET", headers: h, body: body }); }
+    var res;var url = /^https?:\/\//.test(path) ? path : BASE + path;
+     try { res  = await fetch(url, { method: o.method || "GET", headers: h, body: body }); }
     catch (e) { throw { status: 0, code: "network", message: "network" }; }
     var text = "", data = null;
     try { text = await res.text(); } catch (e) {}
@@ -1531,10 +1530,13 @@ window.KC_AI = {"enabled": true};
   if (savedSize === "large") { applySize("large"); setSize("large"); }
 
   /* ---------- the AI engine (shared by every app) ---------- */
-  var samplePromise = null;
+  var samplePromise = nul
   function getSample() {
     if (!samplePromise) {
-      samplePromise = (window.claude && window.claude.use)
+      samplePromise = (window.claude && window.
+      
+      
+      )
         ? window.claude.use("sample").then(function (s) { return s || null; }, function () { return null; })
         : Promise.resolve(null);
     }
